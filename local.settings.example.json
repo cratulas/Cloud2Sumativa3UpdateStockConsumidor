@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "java",
+    "DB_URL": "jdbc:oracle:thin:@<TU_TNS_ALIAS_AQUI>",
+    "DB_USER": "<USUARIO_BASE_DATOS>",
+    "DB_PASS": "<CONTRASEÑA_BASE_DATOS>",
+    "TNS_ADMIN": "<RUTA_LOCAL_A_TU_WALLET>"
+  }
+}
